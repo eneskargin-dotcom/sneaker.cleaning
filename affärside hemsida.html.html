@@ -1,0 +1,407 @@
+```html
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneaker Cleaning UF</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url("https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #ddd;
+            font-size: 18px;
+        }
+
+        nav {
+            background-color: #181818;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #bdbdbd;
+        }
+
+        section {
+            padding: 55px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        section p {
+            line-height: 1.7;
+        }
+
+        .omoss {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .bild {
+            width: 420px;
+            max-width: 90%;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        .tjanster {
+            background-color: white;
+        }
+
+        .priser {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .pris {
+            background-color: white;
+            padding: 30px;
+            width: 230px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .pris:hover {
+            transform: translateY(-5px);
+        }
+
+        .pris h3 {
+            margin-top: 5px;
+        }
+
+        .pris p {
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .kontakt {
+            background-color: #e8e8e8;
+        }
+
+        .knapp {
+            display: inline-block;
+            background-color: #181818;
+            color: white;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 15px;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .knapp:hover {
+            background-color: #444;
+            transform: scale(1.05);
+        }
+
+        /* Bokningsformulär */
+
+        .bokning {
+            background-color: white;
+        }
+
+        .form {
+            max-width: 450px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .form input, .form select, .form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+
+        /* Bildgalleri */
+
+        .galleri {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .galleri img {
+            width: 280px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Vanliga frågor */
+
+        .faq {
+            background-color: #e8e8e8;
+        }
+
+        .faq details {
+            max-width: 650px;
+            margin: 12px auto;
+            background-color: white;
+            padding: 18px;
+            border-radius: 8px;
+            text-align: left;
+            cursor: pointer;
+        }
+
+        .faq summary {
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #181818;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            header {
+                padding: 70px 15px;
+            }
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            .pris {
+                width: 80%;
+            }
+
+            .galleri img {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sneaker Cleaning</h1>
+        <p>Vi gör dina sneakers rena igen!</p>
+        <a class="knapp" href="#tjanster">Se våra tjänster</a>
+    </header>
+
+    <nav>
+        <a href="affärside hemsida.html 2.html">Om oss</a>
+        <a href="#tjanster">Tjänster</a>
+        <a href="#priser">Priser</a>
+        <a href="#galleri">Galleri</a>
+        <a href="#bokning">Boka</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <section id="omoss">
+        <div class="omoss">
+            <h2>Om oss</h2>
+            <p>
+                Vi är ett UF-företag som erbjuder rengöring av sneakers.
+                Vårt mål är att hjälpa människor att hålla sina skor rena
+                och fräscha istället för att köpa nya.
+                Vi vill erbjuda en enkel och prisvärd tjänst för alla
+                som vill ta hand om sina skor.
+            </p>
+        </div>
+    </section>
+
+    <section class="tjanster" id="tjanster">
+        <h2>Våra tjänster</h2>
+
+        <img class="bild"
+        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800"
+        alt="Röd sneaker">
+
+        <p>
+            Vi rengör dina sneakers och hjälper dem att se
+            fräschare ut igen. Du lämnar in dina skor och vi tar hand om resten.
+        </p>
+    </section>
+
+    <section id="priser">
+        <h2>Våra priser</h2>
+        <p>Vi erbjuder bra priser för rengöring av dina sneakers.</p>
+
+        <div class="priser">
+
+            <div class="pris">
+                <h3>Enkel rengöring</h3>
+                <p>... kr</p>
+                <small>För lättare smuts och fläckar.</small>
+            </div>
+
+            <div class="pris">
+                <h3>Grundlig rengöring</h3>
+                <p>... kr</p>
+                <small>För en mer noggrann rengöring.</small>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- NY FUNKTION: BILDGALLERI -->
+
+    <section id="galleri" class="tjanster">
+        <h2>Bildgalleri</h2>
+        <p>Här kan du se exempel på sneakers.</p>
+
+        <div class="galleri">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+            alt="Röda sneakers">
+
+            <img src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?w=600"
+            alt="Sneakers">
+
+            <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600"
+            alt="Vita sneakers">
+        </div>
+    </section>
+
+    <!-- NY FUNKTION: BOKNINGSFORMULÄR -->
+
+    <section id="bokning" class="bokning">
+        <h2>Boka rengöring</h2>
+        <p>Fyll i formuläret om du vill boka en rengöring.</p>
+
+        <form class="form" id="bokningsForm">
+
+            <label for="namn">Ditt namn:</label>
+            <input type="text" id="namn" placeholder="Skriv ditt namn" required>
+
+            <label for="telefon">Telefonnummer:</label>
+            <input type="tel" id="telefon" placeholder="Ditt telefonnummer" required>
+
+            <label for="tjanst">Välj rengöring:</label>
+            <select id="tjanst" required>
+                <option value="">Välj en tjänst</option>
+                <option>Enkel rengöring</option>
+                <option>Grundlig rengöring</option>
+            </select>
+
+            <label for="meddelande">Övrigt meddelande:</label>
+            <textarea id="meddelande" rows="4"
+            placeholder="Skriv något om dina skor..."></textarea>
+
+            <button type="submit" class="knapp">Skicka bokning</button>
+
+        </form>
+
+        <p id="bekraftelse"></p>
+    </section>
+
+    <!-- NY FUNKTION: VANLIGA FRÅGOR -->
+
+    <section class="faq" id="faq">
+        <h2>Vanliga frågor</h2>
+
+        <details>
+            <summary>Hur lång tid tar rengöringen?</summary>
+            <p>Det beror på hur smutsiga skorna är och vilken rengöring du väljer.</p>
+        </details>
+
+        <details>
+            <summary>Kan ni rengöra alla sneakers?</summary>
+            <p>Vi försöker rengöra olika typer av sneakers. Det beror på materialet.</p>
+        </details>
+
+        <details>
+            <summary>Hur bokar jag?</summary>
+            <p>Du kan använda bokningsformuläret på hemsidan.</p>
+        </details>
+
+        <details>
+            <summary>Varför ska jag rengöra mina skor?</summary>
+            <p>Genom att ta hand om dina skor kan du använda dem längre istället för att köpa nya.</p>
+        </details>
+    </section>
+
+    <section class="kontakt" id="kontakt">
+        <h2>Kontakta oss</h2>
+        <p>Vill du få dina sneakers rengjorda? Kontakta oss!</p>
+
+        <p>Instagram: @e.1903333</p>
+        <p>Snapchat: @e.k163</p>
+        <p>TikTok: @e.k1903333</p>
+
+        <a class="knapp" href="https://www.instagram.com/e.1903333/" target="_blank">
+            Kontakta oss
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Sneaker Cleaning UF</p>
+        <small>Rena skor, bättre känsla.</small>
+    </footer>
+
+    <!-- JAVASCRIPT: BEKRÄFTELSE VID BOKNING -->
+
+    <script>
+        document.getElementById("bokningsForm").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let namn = document.getElementById("namn").value;
+
+            document.getElementById("bekraftelse").innerHTML =
+                "Tack " + namn + "! Ditt formulär har skickats.";
+
+            document.getElementById("bekraftelse").style.color = "green";
+
+            this.reset();
+
+        });
+    </script>
+
+</body>
+</html>
+```
